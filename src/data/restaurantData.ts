@@ -76,7 +76,7 @@ export const CAFEELA_MENU: CafeelaDish[] = [
     servingNote: 'Served sizzling with Roghni or Garlic Naan',
     pricePkr: 2850,
     sculptureId: 'karahi',
-    image: '/src/assets/images/cafeela_karahi_wagyu_1797499343372.jpg',
+    image: './src/assets/images/cafeela_karahi_wagyu_1797499343372.jpg',
     imageAlt: 'Hammered copper karahi filled with creamy Pakistani White Karahi, ginger, and naan',
     tagNote: 'Popular · Full Karahi',
   },
@@ -91,7 +91,7 @@ export const CAFEELA_MENU: CafeelaDish[] = [
     servingNote: 'Includes emerald mint chutney & charred onions',
     pricePkr: 3650,
     sculptureId: 'bbq',
-    image: '/src/assets/images/cafeela_bbq_platter_1797499343576.jpg',
+    image: './src/assets/images/cafeela_bbq_platter_1797499343576.jpg',
     imageAlt: 'Sizzling Pakistani BBQ platter with Dumba Namkeen Boti, mutton ribs, and seekh kababs',
     tagNote: 'Live Charcoal Sigri · 500g',
   },
@@ -106,7 +106,7 @@ export const CAFEELA_MENU: CafeelaDish[] = [
     servingNote: 'Served on a sizzling cast-iron skillet',
     pricePkr: 2250,
     sculptureId: 'steak',
-    image: '/src/assets/images/cafeela_tarragon_steak_1797499343062.jpg',
+    image: './src/assets/images/cafeela_tarragon_steak_1797499343062.jpg',
     imageAlt: 'Charcoal-seared Prime Beef Tarragon Steak with creamy tarragon sauce',
     tagNote: "Cafeela's Steak · Best Seller",
   },
@@ -286,4 +286,4 @@ export const SEATING_ZONES: SeatingZone[] = [
   },
 ];
 
-export const CAFEELA_INTERIOR_IMAGE = '/src/assets/images/cafeela_dha_interior_1797499343227.jpg';
+export const CAFEELA_INTERIOR_IMAGE = './src/assets/images/cafeela_dha_interior_1797499343227.jpg';

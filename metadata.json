@@ -1,0 +1,6 @@
+{
+  "name": "Aurelia — Hearth & Cellar",
+  "description": "An interactive 3D fine-dining restaurant experience featuring wood-fired tasting menus, sommelier cellar pairings, and table reservations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
